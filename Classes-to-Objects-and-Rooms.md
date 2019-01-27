@@ -40,6 +40,7 @@ class Player {  // Transpiles to Player.object.gmx
 Classes extending a class with the `@Object` tag are also transpiled to `Objects` for Game Maker. Its methods, if overriding an existing method with the `@Action` tag, get treated as if they has the `@Action` tag.
 
 ```ts
+/** @Object */
 declare class Object {
     /** @Action 0 0 */
     create() {}
