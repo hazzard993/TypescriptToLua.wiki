@@ -20,7 +20,8 @@ class Player {  // Transpiles to Player.object.gmx
 /** @Room */
 class room0 {   // Transpiles to room0.room.gmx
     creationCode() {}   // The code in this block is placed into the creation code
-    otherMethod() {}    // UNSUPPORTED, only a method named `creationCode` is allowed in a class
+    otherMethod() {}    // UNSUPPORTED, only a method named `creationCode`
+                        // is allowed in a class with the @Room tag
 }
 ```
 
